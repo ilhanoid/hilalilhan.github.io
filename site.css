@@ -1,0 +1,142 @@
+:root{--ink:#172533;--muted:#63717b;--teal:#287f78;--line:#e2e7e6;--paper:#fbfcfb;--soft:#f1f6f3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;line-height:1.65}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}.container{max-width:1030px;margin:auto;padding:0 28px}.top{border-bottom:1px solid var(--line);background:rgba(251,252,251,.94)}.top .container{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:750;color:var(--ink);letter-spacing:-.025em;font-size:1.13rem}.top-links{display:flex;gap:22px;font-size:.88rem}.hero{display:grid;grid-template-columns:190px 1fr;align-items:center;gap:47px;padding:78px 0 75px}.portrait{width:190px;height:190px;border-radius:50%;object-fit:cover;object-position:center;background:#e7eeeb;border:5px solid white;box-shadow:0 8px 32px #23483b1a}.portrait-placeholder{width:190px;height:190px;border-radius:50%;background:#dfebe5;display:flex;align-items:center;justify-content:center;color:#6e8e80;font-size:4rem;border:5px solid white;box-shadow:0 8px 32px #23483b1a}.eyebrow{color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;margin:0 0 10px}h1{font-size:clamp(2.7rem,5vw,4.1rem);letter-spacing:-.065em;line-height:1.12;margin:0 0 13px;font-weight:800}h2{font-size:1.8rem;letter-spacing:-.045em;margin:0 0 10px}h3{font-size:1.17rem;letter-spacing:-.025em;margin:0 0 8px}.hero p{color:var(--muted);max-width:650px;margin:0 0 15px}.hero .subtitle{font-size:1.08rem;color:#344d54}.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:23px}.pill{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:7px;padding:8px 15px;font-size:.87rem;font-weight:650;background:white;color:var(--ink)}.pill.primary{background:var(--teal);border-color:var(--teal);color:white}.pill:hover{background:#eaf3ef;text-decoration:none}.pill.primary:hover{background:#20665f}.section{padding:57px 0 30px;border-top:1px solid var(--line)}.section-intro{color:var(--muted);margin:0 0 27px;max-width:740px}.project{display:grid;grid-template-columns:280px 1fr;gap:28px;padding:23px 0;border-bottom:1px solid var(--line);align-items:center}.project:last-child{border-bottom:0}.project-art{height:175px;border-radius:10px;overflow:hidden;background:#dcebe7}.project-art img{width:100%;height:100%;object-fit:cover;display:block}.project p{color:var(--muted);font-size:.95rem;margin:0 0 10px}.tags{color:var(--teal);font-size:.76rem;font-weight:700;letter-spacing:.02em;margin:0 0 8px}.project-links{display:flex;gap:20px;font-size:.87rem;font-weight:650}.labs{display:grid;grid-template-columns:1fr 1fr;gap:17px}.lab{padding:20px;border:1px solid var(--line);border-radius:10px;background:white}.lab strong{display:block;font-size:.96rem;line-height:1.35}.lab span{display:block;color:var(--muted);font-size:.85rem;margin:6px 0 12px}.lab a{font-weight:650;font-size:.85rem}.cv{background:var(--soft);border-radius:13px;padding:29px 33px;margin:25px 0 75px;display:flex;align-items:center;justify-content:space-between;gap:18px}.cv p{margin:4px 0 0;color:var(--muted);font-size:.92rem}.footer{border-top:1px solid var(--line);padding:25px 0 35px;color:var(--muted);font-size:.82rem}@media(max-width:690px){.top .container{min-height:68px}.top-links{gap:12px;font-size:.82rem}.container{padding:0 20px}.hero{display:flex;flex-direction:column;align-items:flex-start;gap:23px;padding:50px 0}.portrait,.portrait-placeholder{width:145px;height:145px}.project{grid-template-columns:1fr;gap:13px}.project-art{height:210px}.labs{grid-template-columns:1fr}.cv{align-items:flex-start;flex-direction:column;padding:24px}.section{padding-top:43px}}
+  .project-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}.project-heading h3{margin-bottom:8px}.project-resource-links{display:inline-flex;gap:9px;align-items:center;white-space:nowrap;font-size:.8rem;font-weight:650}.project-resource-links a{color:var(--teal)}.project-resource-links .sep{color:#98a4a7}.project .affiliation{margin-top:14px;font-size:.88rem;line-height:1.75;color:var(--muted)}.project .affiliation strong{color:var(--ink)}.project .affiliation a{font-weight:600}
+.project h3 a{color:inherit;text-decoration:underline;text-decoration-color:#b7d5ce;text-underline-offset:3px}.project h3 a:hover{color:var(--teal)}.project-video{margin:7px 0 4px!important;font-size:.89rem!important;font-weight:650}.project-art img{object-position:center}.affiliation a{border-bottom:1px solid #c5ded7}.affiliation a:hover{border-color:var(--teal)}
+
+/* Taller project frames; preserve portrait-like vest without clipping. */
+.project-art{height:255px;display:flex;align-items:center;justify-content:center}.project-art img{object-fit:contain;object-position:center}.project{align-items:center}.project-resource-links{margin-left:auto}.hero .links{margin-top:17px}@media(max-width:690px){.project-art{height:280px}}
+
+
+
+/* Compact inline icons for intro resource links. */
+.hero .links .pill{gap:8px}
+.hero .links .pill svg{height:16px;width:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hero .links .pill .external-arrow{font-size:.85em;opacity:.7}
+.hero strong{color:var(--ink);font-weight:700}
+
+
+/* December update: compact Projects dropdown on every page. */
+.top { position: relative; z-index: 20; }
+.top-links { display: flex; align-items: center; justify-content: flex-end; }
+.projects-menu { position: relative; }
+.projects-menu summary {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 13px;
+  color: var(--ink); font-weight: 700; font-size: .89rem;
+  border-radius: 9px; cursor: pointer; user-select: none; list-style: none;
+  border: 1px solid transparent;
+}
+.projects-menu summary::-webkit-details-marker { display: none; }
+.projects-menu summary::marker { content: ''; }
+.projects-menu summary:hover, .projects-menu[open] summary,
+.projects-menu summary:focus-visible { background: var(--soft); border-color: var(--line); }
+.projects-menu summary:focus-visible, .dropdown a:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.projects-menu summary svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; transition: transform .18s ease; }
+.projects-menu[open] summary svg { transform: rotate(180deg); }
+.dropdown {
+  position: absolute; right: 0; top: calc(100% + 11px); z-index: 50;
+  min-width: 315px; max-width: calc(100vw - 36px);
+  padding: 8px; background: #fff; border: 1px solid var(--line);
+  border-radius: 12px; box-shadow: 0 16px 44px rgba(23, 37, 51, .13);
+}
+.dropdown a { color: var(--ink); display: block; padding: 10px 12px; font-size: .87rem; line-height: 1.4; border-radius: 7px; font-weight: 550; }
+.dropdown a:hover, .dropdown a[aria-current="page"] { background: var(--soft); color: var(--teal); text-decoration: none; }
+.dropdown a + a { margin-top: 2px; }
+
+/* Individual project pages preserve the original project's two-column layout. */
+.project-page { padding-top: 57px; padding-bottom: 88px; }
+.back-link { display: inline-block; color: var(--teal); font-size: .88rem; font-weight: 650; margin-bottom: 21px; }
+.project-feature { border: 0; align-items: center; grid-template-columns: minmax(280px, 385px) 1fr; gap: 43px; padding: 12px 0 0; }
+.project-feature .project-art { min-height: 350px; height: auto; aspect-ratio: 1 / 1; border-radius: 15px; }
+.project-feature .project-art img { width: 100%; height: 100%; max-height: 420px; object-fit: contain; object-position: center; }
+.project-feature h1 { font-size: clamp(1.85rem, 3.2vw, 2.55rem); margin: 0 0 16px; letter-spacing: -.05em; line-height: 1.15; }
+.project-feature .tags { margin-bottom: 14px; }
+.project-feature p { font-size: 1rem; line-height: 1.8; margin-bottom: 14px; }
+.project-feature .affiliation { border-top: 1px solid var(--line); padding-top: 19px; margin-top: 22px; font-size: .92rem; }
+.project-feature .project-resource-links { margin-left: 0; margin-top: 14px; }
+.project-feature .project-heading { display: block; }
+.project-feature .project-heading h1 { margin-bottom: 10px; }
+@media (max-width: 730px) {
+  .project-feature { display: flex; flex-direction: column; align-items: stretch; gap: 24px; }
+  .project-feature .project-art { aspect-ratio: 4 / 3; min-height: 260px; width: 100%; }
+  .project-feature .project-art img { max-height: 320px; }
+  .project-page { padding-top: 38px; padding-bottom: 64px; }
+  .dropdown { min-width: min(315px, calc(100vw - 35px)); }
+}
+
+/* Draft palette: restrained lavender and plum for headings, keeping teal links. */
+:root { --plum-title: #60408e; --lavender-label: #785ca6; }
+.hero h1, .project-feature h1 { color: var(--plum-title); }
+.hero .eyebrow, .project-feature .tags { color: var(--lavender-label); }
+
+
+/* December refinement: restrained dark / light purple accent system. */
+:root {
+  --purple-dark: #402159;
+  --purple-medium: #62427f;
+  --purple-light: #ad8bd5;
+  --purple-wash: #eee4fa;
+  --purple-stroke: #d8c8e9;
+  --plum-title: var(--purple-dark);
+  --lavender-label: var(--purple-medium);
+}
+.hero h1, .project-feature h1, .research-list-page h1,
+.research-list-page h2 { color: var(--purple-dark); }
+.tags, .project-feature .tags { color: var(--purple-medium); }
+
+/* Prose links: inner-site links use dark-purple underlines, external links light purple. */
+a.internal-link:not(.pill):not(.project-image-link),
+a.external-link:not(.pill):not(.project-image-link) {
+  color: inherit;
+  text-decoration-line: underline;
+  text-decoration-thickness: 1.5px;
+  text-decoration-style: solid;
+  text-underline-offset: 3.5px;
+}
+a.internal-link:not(.pill):not(.project-image-link) { text-decoration-color: var(--purple-dark); }
+a.external-link:not(.pill):not(.project-image-link) { text-decoration-color: var(--purple-light); }
+a.internal-link:hover, a.external-link:hover { color: var(--purple-dark) !important; }
+a:focus-visible { outline: 2px solid var(--purple-medium); outline-offset: 3px; }
+
+/* Social/profile links: dark border, subtle purple fill on hover (no underlines on pills). */
+.links .pill { border: 1.5px solid var(--purple-dark); background: #fff;
+  color: var(--purple-dark); transition: background .17s, border-color .17s, color .17s; }
+.links .pill:hover, .links .pill:focus-visible {
+  background: var(--purple-wash); border-color: var(--purple-light); color: var(--purple-dark);
+  text-decoration: none;
+}
+.hero .links .pill { gap: 8px; }
+.hero .links .pill svg { stroke: currentColor; }
+.hero p { color: #53606b; }
+.hero { align-items: start; }
+
+/* Simple navigation replaces the prior dropdown. */
+.top .nav-link { color: var(--purple-dark); font-weight: 700; padding: 9px 12px;
+  border-radius: 7px; text-decoration: none !important; }
+.top .nav-link:hover, .top .nav-link[aria-current="page"] { background: var(--purple-wash); }
+.top .brand { color: var(--purple-dark); text-decoration: none; }
+
+/* Project index: photographs on the left, full original project texts on the right. */
+.research-list-page { padding: 58px 0 85px; border-top: 0; }
+.research-list-page .page-heading { margin-bottom: 18px; }
+.research-list-page h1 { font-size: clamp(2.2rem,4vw,3.1rem); margin: 0 0 14px; }
+.research-list-page .section-intro { margin-bottom: 23px; }
+.research-list-page .project { grid-template-columns: 300px minmax(0,1fr); gap: 30px;
+  padding: 30px 0; border-color: var(--line); }
+.research-list-page .project h2 { font-size: 1.3rem; line-height: 1.4; letter-spacing: -.025em;
+  margin: 0 0 11px; }
+.research-list-page .project-art { height: 260px; border: 1px solid var(--line);
+  background: #f2f0f7; }
+.project-image-link { display: flex; width: 100%; height: 100%; align-items: center;
+  justify-content: center; }
+.project-image-link img { height: 100%; width: 100%; object-fit: contain; }
+.research-list-page .affiliation { margin-top: 13px; }
+.project-feature .project-art { border: 1px solid var(--line); background: #f2f0f7; }
+.project-feature .project-resource-links a, .project-resource-links a { color: var(--purple-dark); }
+@media (max-width: 750px) {
+ .research-list-page { padding: 34px 0 60px; }
+ .research-list-page .project { display: flex; flex-direction: column; align-items: stretch; gap: 17px; }
+ .research-list-page .project-art { width: 100%; height: min(68vw,320px); }
+}
+
+/* Remove the old teal underlines from lab links in the earlier template. */
+.project .affiliation a.external-link { border-bottom: none; }
