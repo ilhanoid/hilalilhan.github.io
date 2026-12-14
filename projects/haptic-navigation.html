@@ -1,17 +1,151 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Vibrotactile Navigation Assistance research project by Hilal İlhan." name="description"/>
-<title>Vibrotactile Navigation Assistance · Hilal İlhan</title>
-<link href="../site.css" rel="stylesheet"/>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A vibrotactile vest-based navigation assistance system for blind users — research by Hilal İlhan and Taha Berk Koç.">
+  <title>Vibrotactile Vest-Based Navigation Assistance · Hilal İlhan</title>
+  <link rel="stylesheet" href="../site.css">
+  <style>
+    /* Scoped to this project: does not change the rest of the website. */
+    .haptic-article { max-width: 1000px; margin: 0 auto; padding: 48px 0 100px; }
+    .haptic-article h1 { color: var(--purple-dark, #402159); font-size: clamp(2rem, 4.5vw, 3.25rem); line-height: 1.16; letter-spacing: -.045em; margin: 14px 0 18px; }
+    .haptic-article h2 { color: var(--purple-dark, #402159); font-size: clamp(1.35rem, 2.6vw, 1.85rem); margin: 52px 0 14px; line-height: 1.3; }
+    .haptic-article p, .haptic-article li { font-size: 1rem; line-height: 1.86; color: #53606b; }
+    .haptic-article p { margin: 0 0 21px; }
+    .haptic-article .publication { font-size: .99rem; color: #364453; margin-bottom: 10px; }
+    .haptic-article .lab-line { margin-bottom: 34px; font-size: .97rem; }
+    .haptic-article .lead { color: #374451; font-size: 1.07rem; }
+    .haptic-article a.external-link { color: inherit; text-decoration: underline; text-decoration-color: var(--purple-light, #ad8bd5); text-underline-offset: 4px; }
+    .haptic-article a.external-link:hover { color: var(--purple-dark, #402159); }
+    .haptic-article .back-link { color: var(--purple-dark, #402159); text-decoration: underline; text-decoration-color: var(--purple-dark, #402159); }
+
+    /* Figure cards keep images intact — no forced cropping. */
+    .haptic-article figure { margin: 27px 0 34px; }
+    .haptic-article .figure-frame { background: #f6f3fa; border: 1px solid #e8e0f0; border-radius: 13px; padding: 15px; display: flex; align-items: center; justify-content: center; min-width: 0; overflow: hidden; }
+    .haptic-article .figure-frame img { display: block; max-width: 100%; max-height: 100%; width: 100%; height: 100%; object-fit: contain; }
+    .haptic-article .figure-single .figure-frame { min-height: 260px; height: auto; padding: 18px; }
+    .haptic-article .figure-single img { width: auto; height: auto; max-width: 100%; max-height: 480px; }
+    .haptic-article .figure-single.wide img { max-height: 570px; }
+    .haptic-article .figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .haptic-article .figure-pair .figure-frame { height: 300px; }
+    /* The main simulation gets most of the width, but both frames have the same height. */
+    .haptic-article .figure-pair.intro-pair { grid-template-columns: 2.1fr 1fr; margin-top: 30px; }
+    .haptic-article .figure-pair.intro-pair .figure-frame { height: 405px; }
+    .haptic-article .figure-pair.hardware-pair .figure-frame { height: 335px; }
+    .haptic-article .figure-pair.warning-pair .figure-frame { height: 280px; }
+    .haptic-article .figure-pair.study-pair .figure-frame { height: 290px; }
+    .haptic-article .figure-pair figcaption, .haptic-article .figure-single figcaption { font-size: .83rem; color: #68727d; margin-top: 8px; text-align: center; }
+    .haptic-article .strategy-list { margin: 0 0 28px; padding-left: 1.35em; }
+    .haptic-article .strategy-list li { padding-left: 4px; margin-bottom: 8px; }
+    .haptic-article .strategy-list strong { color: #354451; }
+    .haptic-article .strategy-photo { margin: 22px 0 16px; }
+    .haptic-article .strategy-photo .figure-frame { min-height: 0; }
+    .haptic-article .strategy-photo img { max-height: 420px; }
+    @media (max-width: 700px) {
+      .haptic-article { padding: 32px 0 65px; }
+      .haptic-article h2 { margin-top: 38px; }
+      .haptic-article .figure-pair, .haptic-article .figure-pair.intro-pair { grid-template-columns: 1fr; gap: 12px; }
+      .haptic-article .figure-pair .figure-frame,
+      .haptic-article .figure-pair.intro-pair .figure-frame,
+      .haptic-article .figure-pair.hardware-pair .figure-frame,
+      .haptic-article .figure-pair.warning-pair .figure-frame,
+      .haptic-article .figure-pair.study-pair .figure-frame { height: 280px; }
+      .haptic-article .figure-single img { max-height: 330px; }
+      .haptic-article .figure-frame { padding: 11px; }
+    }
+  </style>
 </head>
 <body>
-<header class="top"><div class="container"><a class="brand" href="../index.html">Hilal İlhan</a><nav aria-label="Main navigation" class="top-links"><a class="nav-link internal-link" href="../research-projects.html">Research Projects</a></nav></div></header>
-<main class="container"><section class="project-page">
-<a class="back-link internal-link" href="../research-projects.html">← Back to Research Projects</a>
-<article class="project project-feature"><div class="project-art"><img alt="Vibrotactile navigation vest project photo" onerror="this.onerror=null;this.src='../images/haptic-navigation.svg'" src="../images/vest.png"/></div><div><div class="tags">HAPTICS · COMPUTER VISION · NAVIGATION</div><h1>Vibrotactile Navigation Assistance</h1><p>Developing a wearable haptic navigation system for blind users, combining stereo camera perception with vibrotactile guidance and obstacle warnings. Designed and evaluated haptic patterns in experiments with 18 participants.</p><p class="affiliation"><strong>Supervisor:</strong> Prof. <a class="external-link" href="https://mysite.ku.edu.tr/cbasdogan/" rel="noopener noreferrer" target="_blank">Çağatay Başdoğan</a><br/><strong>Laboratory:</strong> <a class="external-link" href="https://research.ku.edu.tr/research-infrastructure/laboratories/rml/" rel="noopener noreferrer" target="_blank">Robotics and Mechatronics Laboratory, Koç University</a></p></div></article>
-</section></main>
-</body></html>
+  <header class="top">
+    <div class="container">
+      <a class="brand" href="../index.html">Hilal İlhan</a>
+      <nav aria-label="Main navigation" class="top-links">
+        <a class="nav-link internal-link" href="../research-projects.html">Research Projects</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="haptic-article">
+      <a class="back-link internal-link" href="../research-projects.html">← Back to Research Projects</a>
+      <h1>A Vibrotactile Vest-Based Navigation Assistance System for Blind Users</h1>
+
+      <p class="publication">Manuscript in preparation for the 2027 IEEE World Haptics Conference, Boston: Hilal İlhan, <a class="external-link" href="https://tahaberkkoc.github.io/" target="_blank" rel="noopener noreferrer">Taha Berk Koç</a>, Prof. <a class="external-link" href="https://mysite.ku.edu.tr/cbasdogan/" target="_blank" rel="noopener noreferrer">Çağatay Başdoğan</a>.</p>
+      <p class="lab-line"><strong>Laboratory:</strong> <a class="external-link" href="https://research.ku.edu.tr/research-infrastructure/laboratories/rml/" target="_blank" rel="noopener noreferrer">Robotics and Mechatronics Laboratory, Koç University</a></p>
+
+      <!-- Two equal-height frames: main_sim is wider, human is narrower. -->
+      <figure class="figure-pair intro-pair" aria-label="Simulation and human navigation images">
+        <div class="figure-frame"><img src="../images/haptic/main_sim.png" alt="Navigation system main simulation" loading="eager"></div>
+        <div class="figure-frame"><img src="../images/haptic/human.jpg" alt="Human wearing the navigation system" loading="eager"></div>
+      </figure>
+
+      <p class="lead">By communicating both directional guidance and obstacle warnings through a haptic vest, this project aims to support independent navigation for visually impaired people while preserving the user's auditory awareness. We developed a wearable navigation assistance system that combines depth-camera-based environmental perception with vibrotactile feedback. Particular emphasis is placed on developing human-centered navigation strategies that account for perceptual limitations, reaction times, and natural walking behavior.</p>
+
+      <h2>System Architecture and Environmental Mapping</h2>
+      <figure class="figure-pair hardware-pair" aria-label="Camera and vibrotactile vest hardware">
+        <div class="figure-frame"><img src="../images/haptic/camera.jpg" alt="ZED 2 depth camera" loading="lazy"></div>
+        <div class="figure-frame"><img src="../images/haptic/vest.png" alt="bHaptics vibrotactile vest" loading="lazy"></div>
+      </figure>
+      <p>The system integrates a ZED 2 stereo depth camera, a bHaptics vibrotactile vest, and a portable computer carried in a backpack. Depth information is processed through floor-plane estimation and temporal filtering to construct a two-dimensional occupancy grid representing traversable areas and surrounding obstacles. Simultaneously, visual-inertial pose estimation continuously tracks the user's position and heading within the environment.</p>
+      <p>To establish a correspondence between real-world directions and vibration locations, the human torso is modeled as an ellipse customized using individual body measurements. This representation accounts for variations in body dimensions and physical gaps between the vest's actuators. Vibration intensities are interpolated between neighboring motors to convey intermediate angular directions beyond the physical motor resolution.</p>
+
+      <h2>Haptic Signal Design and Perception</h2>
+      <figure class="figure-single wide">
+        <div class="figure-frame"><img src="../images/haptic/signal_classes.png" alt="Navigation, warning, and supplementary haptic signal classes" loading="lazy"></div>
+      </figure>
+      <figure class="figure-pair warning-pair" aria-label="Front-right warning signal and its vibration pattern">
+        <div class="figure-frame"><img src="../images/haptic/warning_right_front.gif" alt="Front-right warning animation" loading="lazy"></div>
+        <div class="figure-frame"><img src="../images/haptic/warning_right_front_pattern.gif" alt="Front-right warning vibration pattern" loading="lazy"></div>
+      </figure>
+      <p>We developed a library of 24 vibrotactile signals across three categories — navigation, warning, and supplementary feedback. The signal designs explore different spatial and temporal vibration patterns, including discrete directional cues and continuously moving vibration patterns.</p>
+      <figure class="figure-pair study-pair" aria-label="Preliminary user study design and participants">
+        <div class="figure-frame"><img src="../images/haptic/survey%20block.jpeg" alt="User study survey block" loading="lazy"></div>
+        <div class="figure-frame"><img src="../images/haptic/human_survey.png" alt="Human survey results" loading="lazy"></div>
+      </figure>
+      <p>A preliminary user study involving 18 participants investigated the intuitiveness, learnability, and distinguishability of these signals, as well as the effects of vibration duration and intensity. Following training, overall recognition accuracy increased from 43.8% to 86.0%, accompanied by improved confidence and reduced response times. The findings guided the elimination of ambiguous patterns and the refinement of signals for subsequent navigation experiments.</p>
+      <figure class="figure-single">
+        <div class="figure-frame"><img src="../images/haptic/training_ui.jpeg" alt="Training experiment user interface" loading="lazy"></div>
+      </figure>
+
+      <h2>Human-Centered Navigation Strategies</h2>
+      <p>The central contribution of this project is the systematic development of four navigation strategies that translate geometric path information into actionable haptic instructions. Each strategy explores a different balance between directional accuracy, walking continuity, and the amount of stimulation delivered to the user.</p>
+
+      <figure class="figure-single strategy-photo">
+        <div class="figure-frame"><img src="../images/haptic/waypoint_nav.png" alt="Non-stop Waypoint Navigation visualization" loading="lazy"></div>
+      </figure>
+      <ul class="strategy-list"><li><strong>Non-stop Waypoint Navigation:</strong> A baseline approach that divides the surrounding space into eight directional regions and communicates the desired heading through discrete vibration patterns. The user continues walking while receiving corrective guidance when deviating from the reference path.</li></ul>
+
+      <figure class="figure-single strategy-photo">
+        <div class="figure-frame"><img src="../images/haptic/stop_and_align_method.png" alt="Stop-and-Align Navigation visualization" loading="lazy"></div>
+      </figure>
+      <ul class="strategy-list"><li><strong>Stop-and-Align Navigation:</strong> Introduces an explicit stop–align–move sequence to prioritize directional accuracy. When a significant deviation occurs, the user stops and follows a continuously updated pointing-arrow vibration until the desired heading is reached.</li></ul>
+
+      <figure class="figure-single strategy-photo">
+        <div class="figure-frame"><img src="../images/haptic/hybrid_method.png" alt="Hybrid Navigation visualization" loading="lazy"></div>
+      </figure>
+      <ul class="strategy-list"><li><strong>Hybrid Navigation:</strong> Combines the previous two approaches through adaptive angular regions. Small deviations are corrected during walking using discrete directional cues, while larger deviations trigger a stop-and-align recovery procedure.</li></ul>
+
+      <figure class="figure-single strategy-photo">
+        <div class="figure-frame"><img src="../images/haptic/nonstop_align.jpeg" alt="Non-stop and Align Navigation visualization" loading="lazy"></div>
+      </figure>
+      <ul class="strategy-list"><li><strong>Non-stop and Align Navigation:</strong> Extends continuous alignment guidance to uninterrupted walking through curved trajectories and adaptive look-ahead distances. Supplementary shoulder vibrations distinguish left and right during small angular corrections, addressing perceptual ambiguity around the frontal torso region.</li></ul>
+
+      <p>Across the navigation framework, anticipatory guidance compensates for human response delays, while recovery mechanisms help users return to the intended trajectory. Obstacle warnings are prioritized over routine navigation instructions.</p>
+      <figure class="figure-single wide">
+        <div class="figure-frame"><img src="../images/haptic/map_and_path.png" alt="Navigation map and planned path" loading="lazy"></div>
+      </figure>
+
+      <h2>Predictive Control Strategies for Haptic Navigation</h2>
+      <figure class="figure-single wide">
+        <div class="figure-frame"><img src="../images/haptic/mpc_sim.gif" alt="Model Predictive Control navigation simulation animation" loading="lazy"></div>
+      </figure>
+      <p>Building on the existing navigation strategies, we are investigating an uncertainty-aware Model Predictive Control (MPC) framework for adaptive haptic guidance. Since human responses to vibrotactile cues are subject to reaction delays, individual differences, and variability in turning behavior, the framework aims to anticipate future human motion and proactively determine the most appropriate guidance cues.</p>
+      <p>The proposed approach combines a learning-based human motion predictor with Conformal Prediction (CP) to quantify uncertainty in predicted trajectories. MPC then evaluates alternative sequences of haptic instructions while considering path-tracking accuracy, movement smoothness, and safety constraints. The framework is being explored through simulation studies using the Hybrid and Non-stop and Align navigation strategies, with the long-term goal of providing personalized guidance that continuously adapts to individual walking behavior.</p>
+    </article>
+  </main>
+</body>
+</html>
+
+
+
